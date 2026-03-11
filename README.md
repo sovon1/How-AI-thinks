@@ -1,4 +1,4 @@
-# How AI Thinks
+#  ^-^
 
 An ambitious, deeply structured repository about how modern AI systems actually work.
 
